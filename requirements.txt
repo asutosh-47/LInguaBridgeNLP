@@ -1,0 +1,6 @@
+deep_translator
+streamlit
+nltk
+spacy
+speech_recognition
+scikit-learn
